@@ -2883,7 +2883,7 @@ def show_admin_revenue_report(call):
         
          text = """<b>MANAGE PRODUCTS</b>""" 
 
-    ‎markup = InlineKeyboardMarkup(row_width=1)
+markup= Inlinekeyboardmarkup(row_witdh=1)
 ‎markup.add(InlineKeyboardButton("Root Panel", callback_data="manage_category_root"))
 ‎markup.add(InlineKeyboardButton("Non-Root Panel", callback_data="manage_category_nonroot"))
 ‎markup.add(InlineKeyboardButton("iPhone Panel", callback_data="manage_category_iphone"))
