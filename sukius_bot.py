@@ -2882,8 +2882,14 @@ def show_admin_revenue_report(call):
     def show_manage_products(call):
         
          text = """<b>MANAGE PRODUCTS</b>""" 
-‎
 
+    ‎markup = InlineKeyboardMarkup(row_width=1)
+‎markup.add(InlineKeyboardButton("Root Panel", callback_data="manage_category_root"))
+‎markup.add(InlineKeyboardButton("Non-Root Panel", callback_data="manage_category_nonroot"))
+‎markup.add(InlineKeyboardButton("iPhone Panel", callback_data="manage_category_iphone"))
+‎markup.add(InlineKeyboardButton("⬅️ Back", callback_data="admin_products"))
+‎safe_navigate(call, text=text, reply_markup=markup)
+‎
 <b>ROOT PANEL</b>
    Root products yahan dikhenge
 
