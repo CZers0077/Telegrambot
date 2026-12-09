@@ -5070,6 +5070,7 @@ Send messages to users.
 # ============ MAIN ============
 if __name__ == "__main__":
     init_db()
+    threading.Thread(target=lambda: __import__('http.server').HTTPServer(('', int(os.environ.get('PORT', 8080)), __import__('http.server').SimpleHTTPRequestHandler).serve_forever(), daemon=True).start()
     reset_stuck_processing_once()
     threads = [
         threading.Thread(target=check_payments, daemon=True),
