@@ -2881,6 +2881,7 @@ def show_admin_revenue_report(call):
     
     def show_manage_products(call):
     text = """📦 <b>MANAGE PRODUCTS</b> """///
+         
 <b>ROOT PANEL</b>
    Root products yahan dikhenge
 
@@ -3325,13 +3326,13 @@ def show_reseller_price_products(call):
 
 ━━━━━━━━━━━━━━━
 
-🤖 <b>ROOT PANEL</b>
+ <b>ROOT PANEL</b>
    Root products ke reseller prices
 
-📱 <b>NON-ROOT PANEL</b>
+ <b>NON-ROOT PANEL</b>
    Non-Root products ke reseller prices
 
-🍎 <b>IPHONE PANEL</b>
+ <b>IPHONE PANEL</b>
    iPhone products ke reseller prices
 
 ━━━━━━━━━━━━━━━"""
