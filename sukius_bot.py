@@ -2884,10 +2884,10 @@ def show_admin_revenue_report(call):
 <b>ROOT PANEL</b>
    Root products yahan dikhenge
 
-📱 <b>NON-ROOT PANEL</b>
+ <b>NON-ROOT PANEL</b>
    Non-Root products yahan dikhenge
 
-🍎 <b>IPHONE PANEL</b>
+ <b>IPHONE PANEL</b>
    iPhone products yahan dikhenge
 
 ━━━━━━━━━━━━━━━"""
@@ -2963,9 +2963,9 @@ def show_product_management_menu(call, product_id):
 ━━━━━━━━━━━━━━━━━━━
 
 {esc(product['name'])}
-📂 {cat}
-📊 {status}
-🔗 API PID: <code>{esc(api_pid_display)}</code>
+ {cat}
+ {status}
+ API PID: <code>{esc(api_pid_display)}</code>
 
 ━━━━━━━━━━━━━━━━━━━
 
@@ -3107,17 +3107,17 @@ def show_maintenance_products(call):
 def show_add_product_category(call):
     text = """➕ ━━ <b>ADD PRODUCT</b> ━━
 
-📦 Naya product kis category mein add karna hai?
+ Naya product kis category mein add karna hai?
 
 ━━━━━━━━━━━━━━━
 
-🤖 <b>ROOT</b>
+ <b>ROOT</b>
    Root panel ke liye product
 
-📱 <b>NON-ROOT</b>
+ <b>NON-ROOT</b>
    Non-Root panel ke liye product
 
-🍎 <b>IPHONE</b>
+ <b>IPHONE</b>
    iPhone panel ke liye product
 
 ━━━━━━━━━━━━━━━"""
@@ -3148,7 +3148,7 @@ def show_deposit_requests(call):
 
 ━━━━━━━━━━━━━━━━━━━━━
 
-📊 Pending: {len(deposits)}
+ Pending: {len(deposits)}
 
 ━━━━━━━━━━━━━━━━━━━━━
 
